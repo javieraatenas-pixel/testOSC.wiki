@@ -77,6 +77,47 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 ### The Creative commons Licenses can be understood as follows: 
 
+### CC BY — Attribution
+![CC BY](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg)  
+**CCBY Attribution CCBY license:** Requires attribution, allowing others to use, modify, and distribute the work (even commercially) as long as they give credit to the original creator. This is often considered the most open and permissive of the Creative Commons licences.  
+*See for example Item: Eilema griseola Hübner, 1803, Europeana*
+
+---
+
+### CC BY-SA — Attribution ShareAlike
+![CC BY-SA](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)  
+**CCBYSA share alike CCBY-SA license:** Similar to CC BY, but also requires derivative works to be shared under the same licence (ShareAlike). This ensures that any modified versions of the work retain the same freedoms as the original.  
+*See for example Item: Laatste steenlegging nieuwe bestrating door Zoete Lieve Gerritje, Europeana*
+
+---
+
+Other Creative Commons licences provide up front permissions on use while retaining most of the rights recognised by copyright law. However, these are not open licences.
+
+---
+
+### CC BY-NC — Attribution NonCommercial
+![CC BY-NC](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg)  
+**Attribution Non Commercia CCBY-NC licence:** Prohibits commercial reuse. Users can use, modify, and distribute the work non-commercially as long as they give credit to the original creator. This is commonly used when creators want to share their work but restrict commercial exploitation.
+
+---
+
+### CC BY-ND — Attribution NoDerivatives
+![CC BY-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nd.svg)  
+**Attribution No Derivatives CCBY-ND licence:** Prohibits modification. Allows others to use and distribute the work (even commercially) as long as they give credit to the original creator and do not make any changes or derivative works (e.g., translating, remixing, adapting, or building upon the original).
+
+---
+
+### CC BY-NC-SA — Attribution NonCommercial ShareAlike
+![CC BY-NC-SA](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-sa.svg)  
+**Attribution Non Commercial Share Alike CCBY-NC-SA license:** Prohibits other activities in combination, merging elements of CC BY-NC and CC BY-SA, allowing others to use, modify, and distribute the work non-commercially as long as they give credit to the original creator and share their derivative works under the same non-commercial terms.
+
+---
+
+### CC BY-NC-ND — Attribution NonCommercial NoDerivatives
+![CC BY-NC-ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.svg)  
+**Attribution Non Commercial, No derivates CCBY-NC-ND licence:** The most restrictive licence, which permits others to use and share the work non-commercially with attribution, but prohibits any alterations or adaptations to the original work.
+--
+
 [CCBY Attribution](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:CC_BY_icon.svg) CCBY license: Requires attribution, allowing others to use, modify, and distribute the work (even commercially) as long as they give credit to the original creator. This is often considered the most open and permissive of the Creative Commons licences. See for example [Item: Eilema griseola Hübner, 1803, Europeana](https://www.europeana.eu/en/item/840/NHMUKXBMNHXEXXBMNHXEX1563537)
 
 [CCBYSA share alike](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc_by-sa_(1).svg) CCBY-SA license: Similar to CC BY, but also requires derivative works to be shared under the same licence (ShareAlike). This ensures that any modified versions of the work retain the same freedoms as the original. See for example [Item: Laatste steenlegging nieuwe bestrating door Zoete Lieve Gerritje, Europeana](https://www.europeana.eu/en/item/2021633/AtlantisPubliek_detail_aspx_xmldescid_14529420)
