@@ -49,5 +49,5 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 [No derivatives (ND)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
 
-![Public Domain dedication tool (CC0)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-zero.svg) CC0: is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain. 
+[Public Domain dedication tool (CC0)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-zero.svg) CC0: is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain. 
 
