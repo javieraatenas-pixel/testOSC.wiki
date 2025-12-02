@@ -45,7 +45,7 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 [Share alike (SA)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-sa_white.svg) Share alike (SA): Adaptations must be shared under the same terms. 
 
-[Non Commercial (NC)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nc-euro.svg)Non Commercial (NC): Only non-commercial uses of the work are permitted. 
+[Non Commercial (NC)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nc-euro.svg) Non Commercial (NC): Only non-commercial uses of the work are permitted. 
 
-No derivatives (ND)] (https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
+No derivatives (ND)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
 
