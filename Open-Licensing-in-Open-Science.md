@@ -41,11 +41,10 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 ### Understanding the Creative Common licences
 [The licences maintained by Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) include 4 elements represented by a symbol and include public domain mark tool (CC0) and 
 
-Icon representing Creative Commons Attribution licencesAttribution (BY): credit must be given to the creator. 
+![Attribution(BY)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-by_new_white.svg) Attribution(BY): credit must be given to the creator. 
 
-"Icon representing Creative Commons Share Alike licenseShare alike (SA): Adaptations must be shared under the same terms. 
+![Share alike (SA)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-sa_white.svg) Share alike (SA): Adaptations must be shared under the same terms. 
+![Non Commercial (NC)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nc-euro.svg) Non Commercial (NC): Only non-commercial uses of the work are permitted. 
 
-Icon representing Creative Commons Non-Commercial licenceNo Commercial (NC): Only non-commercial uses of the work are permitted. 
-
-Icon representing Creative Commons No Derivatives licenseNo derivatives (ND): No derivatives or adaptations of the work are permitted.
+![No derivatives (ND)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
 
