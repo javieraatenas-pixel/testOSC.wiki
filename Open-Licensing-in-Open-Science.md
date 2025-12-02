@@ -47,5 +47,5 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 [Non Commercial (NC)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nc-euro.svg) Non Commercial (NC): Only non-commercial uses of the work are permitted. 
 
-No derivatives (ND)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
+[No derivatives (ND)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-nd_white.svg) No derivatives (ND): No derivatives or adaptations of the work are permitted.
 
