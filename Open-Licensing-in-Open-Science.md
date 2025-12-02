@@ -42,19 +42,19 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 [The licences maintained by Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) include 4 elements represented by a symbol and include public domain mark tool (CC0)
 
 ### Attribution (BY)
-![CC BY](https://licensebuttons.net/l/by/4.0/88x31.png)  
+[CC BY](https://licensebuttons.net/l/by/4.0/88x31.png)  
 **Attribution (BY):** Credit must be given to the creator.
 
 ### ShareAlike (SA)
-![CC SA](https://licensebuttons.net/l/sa/4.0/88x31.png)  
+[CC SA](https://licensebuttons.net/l/sa/4.0/88x31.png)  
 **ShareAlike (SA):** Adaptations must be shared under the same terms.
 
 ### NonCommercial (NC)
-![CC NC](https://licensebuttons.net/l/nc/4.0/88x31.png)  
+[CC NC](https://licensebuttons.net/l/nc/4.0/88x31.png)  
 **NonCommercial (NC):** Only non-commercial uses of the work are permitted.
 
 ### NoDerivatives (ND)
-![CC ND](https://licensebuttons.net/l/nd/4.0/88x31.png)  
+[CC ND](https://licensebuttons.net/l/nd/4.0/88x31.png)  
 **NoDerivatives (ND):** No derivatives or adaptations of the work are permitted.
 
 ### Public Domain Dedication (CC0)
