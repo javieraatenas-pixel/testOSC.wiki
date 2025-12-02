@@ -42,27 +42,27 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 [The licences maintained by Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) include 4 elements represented by a symbol and include public domain mark tool (CC0)
 
 ### Attribution (BY)
-[CC BY](https://licensebuttons.net/l/by/4.0/88x31.png)  
+![CC BY](https://licensebuttons.net/l/by/4.0/88x31.png)  
 **Attribution (BY):** Credit must be given to the creator.
 
 ### ShareAlike (SA)
-[CC SA](https://licensebuttons.net/l/sa/4.0/88x31.png)  
+![CC SA](https://licensebuttons.net/l/sa/4.0/88x31.png)  
 **ShareAlike (SA):** Adaptations must be shared under the same terms.
 
 ### NonCommercial (NC)
-[CC NC](https://licensebuttons.net/l/nc/4.0/88x31.png)  
+![CC NC](https://licensebuttons.net/l/nc/4.0/88x31.png)  
 **NonCommercial (NC):** Only non-commercial uses of the work are permitted.
 
 ### NoDerivatives (ND)
-[CC ND](https://licensebuttons.net/l/nd/4.0/88x31.png)  
+![CC ND](https://licensebuttons.net/l/nd/4.0/88x31.png)  
 **NoDerivatives (ND):** No derivatives or adaptations of the work are permitted.
 
 ### Public Domain Dedication (CC0)
 ![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)  
-**CC0:** is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain. 
+**CC0:** A public domain dedication tool that waives all copyright and related rights to the extent legally possible. The work may be used for any purpose, including commercial use, without restrictions and without requiring attribution. It effectively places the work in the public domain. 
 
 
-### The creative commons licenses can be understood as follows: 
+### The Creative commons Licenses can be understood as follows: 
 
 [CCBY Attribution](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:CC_BY_icon.svg) CCBY license: Requires attribution, allowing others to use, modify, and distribute the work (even commercially) as long as they give credit to the original creator. This is often considered the most open and permissive of the Creative Commons licences. See for example [Item: Eilema griseola Hübner, 1803, Europeana](https://www.europeana.eu/en/item/840/NHMUKXBMNHXEXXBMNHXEX1563537)
 
