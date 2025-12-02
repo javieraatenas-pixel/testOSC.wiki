@@ -69,12 +69,11 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 ---
 
-### CC0 (Public Domain Dedication)
-![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/zero.svg)  
-**CC0 Icon of public domain dedication tool**  
-**CC0:** is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain.
+### Public Domain Dedication (CC0)
+![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)  
+**CC0:** A public domain dedication tool that waives all copyright and related rights to the extent legally possible. The work may be used for any purpose, including commercial use, without restrictions and without requiring attribution.It effectively places the work in the public domain.
 
-
+---
 
 ### The Creative commons Licenses can be understood as follows: 
 
