@@ -42,24 +42,38 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 [The licences maintained by Creative Commons](https://creativecommons.org/share-your-work/cclicenses/) include 4 elements represented by a symbol and include public domain mark tool (CC0)
 
 ### Attribution (BY)
-![CC BY](https://licensebuttons.net/l/by/4.0/88x31.png)  
-**Attribution (BY):** Credit must be given to the creator.
+![CC BY](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg)  
+**Icon representing Creative Commons Attribution licences**  
+**Attribution (BY):** credit must be given to the creator.
+
+---
 
 ### ShareAlike (SA)
-![CC SA](https://licensebuttons.net/l/sa/4.0/88x31.png)  
-**ShareAlike (SA):** Adaptations must be shared under the same terms.
+![CC SA](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)  
+**Icon representing Creative Commons Share Alike license**  
+**Share alike (SA):** Adaptations must be shared under the same terms.
+
+---
 
 ### NonCommercial (NC)
-![CC NC](https://licensebuttons.net/l/nc/4.0/88x31.png)  
-**NonCommercial (NC):** Only non-commercial uses of the work are permitted.
+![CC NC](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc.svg)  
+**Icon representing Creative Commons Non-Commercial licence**  
+**No Commercial (NC):** Only non-commercial uses of the work are permitted.
+
+---
 
 ### NoDerivatives (ND)
-![CC ND](https://licensebuttons.net/l/nd/4.0/88x31.png)  
-**NoDerivatives (ND):** No derivatives or adaptations of the work are permitted.
+![CC ND](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nd.svg)  
+**Icon representing Creative Commons No Derivatives license**  
+**No derivatives (ND):** No derivatives or adaptations of the work are permitted.
 
-### Public Domain Dedication (CC0)
-![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)  
-**CC0:** A public domain dedication tool that waives all copyright and related rights to the extent legally possible. The work may be used for any purpose, including commercial use, without restrictions and without requiring attribution. It effectively places the work in the public domain. 
+---
+
+### CC0 (Public Domain Dedication)
+![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/zero.svg)  
+**CC0 Icon of public domain dedication tool**  
+**CC0:** is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain.
+
 
 
 ### The Creative commons Licenses can be understood as follows: 
