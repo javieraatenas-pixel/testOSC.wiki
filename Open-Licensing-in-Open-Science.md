@@ -117,3 +117,17 @@ Both the OGL and OPL licences are compatible with the CC BY 4.0 licence, as well
 |                                      | GNU GPL                                   | Copyleft: derivatives must remain open                     | Linux kernel                       |
 |                                      | Apache 2.0                                | Allows commercial use; requires notice preservation        | TensorFlow                         |
 |                                      | BSD License                               | Simple, permissive; attribution required                   | FreeBSD OS                         |
+
+## Exceptions to Open Licences 
+
+Where there is sensitive data and following the principles of [ethical and responsible data stewardship](https://theodi.org/insights/reports/defining-responsible-data-stewardship/#:~:text=We%20understand%20responsible%20data%20stewardship,it%20can%20redress%20structural%20inequalities.), which involves managing data in line with legal and ethical standards, respecting privacy, ensuring security, transparency, and considering societal impact, upholding integrity while promoting trust and accountability in data practices. 
+
+as some materials deemed unsuitable for open sharing including but not limited to: 
+
+Performers' Rights: These may apply to films or sound recordings capturing a person's speech or movement, initially belonging to the person featured. 
+
+Database Rights: Databases are protected under copyright and related rights, belonging to the maker or producer of the materials. 
+
+Contractual Rights: Agreements between creators, producers, employers, and distributors may limit the reuse of materials. Contributors and donors may also impose restrictions through agreements. 
+
+Privacy and Personal Data Protections: Ensure compliance with privacy laws and regulations regarding the handling of personal data. 
