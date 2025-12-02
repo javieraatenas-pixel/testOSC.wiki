@@ -51,9 +51,9 @@ https://wiki.creativecommons.org/wiki/Considerations_for_licensors_and_licensees
 
 [Public Domain dedication tool (CC0)](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc-zero.svg) CC0: is a public domain dedication tool that allows creators to waive all their copyright and related rights to a work worldwide to the extent legally possible. It grants anyone the right to use the work for any purpose, without any restrictions, including commercial use, without requiring attribution. It effectively places the work in the public domain. 
 
-The creative commons licenses can be understood as follows: 
+### The creative commons licenses can be understood as follows: 
 
-[CCBY Attribution](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:CC_BY_icon.svg) CCBY license: Requires attribution, allowing others to use, modify, and distribute the work (even commercially) as long as they give credit to the original creator. This is often considered the most open and permissive of the Creative Commons licences. See for example <iframe src="https://embed.europeana.eu/91619/SMVK_EM_objekt_1209520" width="458" height="600" frameborder="0"></iframe>
+[CCBY Attribution](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:CC_BY_icon.svg) CCBY license: Requires attribution, allowing others to use, modify, and distribute the work (even commercially) as long as they give credit to the original creator. This is often considered the most open and permissive of the Creative Commons licences. See for example ![Item: Eilema griseola(Hübner, 1803) Europeana](Eilema griseola ([Hübner, 1803](https://www.europeana.eu/en/item/840/NHMUKXBMNHXEXXBMNHXEX1563537)))
 
-[CCBYSA share alike](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc_by-sa_(1).svg) CCBY-SA license: Similar to CC BY, but also requires derivative works to be shared under the same licence (ShareAlike). This ensures that any modified versions of the work retain the same freedoms as the original. 
+[CCBYSA share alike](https://commons.wikimedia.org/wiki/Creative_Commons_icons#/media/File:Cc_by-sa_(1).svg) CCBY-SA license: Similar to CC BY, but also requires derivative works to be shared under the same licence (ShareAlike). This ensures that any modified versions of the work retain the same freedoms as the original. See for example ![Item: Laatste steenlegging nieuwe bestrating door Zoete Lieve Gerritje, Europeana](https://www.europeana.eu/en/item/2021633/AtlantisPubliek_detail_aspx_xmldescid_14529420)
 
