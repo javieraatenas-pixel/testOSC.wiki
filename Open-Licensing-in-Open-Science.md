@@ -176,10 +176,18 @@ Where there is sensitive data and following the principles of [ethical and respo
 
 as some materials deemed unsuitable for open sharing including but not limited to: 
 
-Performers' Rights: These may apply to films or sound recordings capturing a person's speech or movement, initially belonging to the person featured. 
+- **Performers' Rights**  
+  - May apply to films or sound recordings capturing a person's speech or movement.  
+  - These rights initially belong to the person featured.
 
-Database Rights: Databases are protected under copyright and related rights, belonging to the maker or producer of the materials. 
+- **Database Rights**  
+  - Databases are protected under copyright and related rights.  
+  - These rights belong to the maker or producer of the materials.
 
-Contractual Rights: Agreements between creators, producers, employers, and distributors may limit the reuse of materials. Contributors and donors may also impose restrictions through agreements. 
+- **Contractual Rights**  
+  - Agreements between creators, producers, employers, and distributors may limit the reuse of materials.  
+  - Contributors and donors may also impose restrictions through agreements.
 
-Privacy and Personal Data Protections: Ensure compliance with privacy laws and regulations regarding the handling of personal data. 
+- **Privacy and Personal Data Protections**  
+  - Ensure compliance with privacy laws and regulations regarding the handling of personal data.
+
