@@ -1,1 +1,36 @@
-Welcome to the testOSC wiki!
+# Open Research Assessment & Open Science OER Toolkit
+
+## Project Overview
+
+This project aims to develop an **Open Educational Resource (OER) toolkit** to support a cultural shift in **research assessment**, aligned with the principles of the **Coalition for Advancing Research Assessment (CoARA)**. The toolkit is designed to equip **early career researchers**, **principal investigators**, and **institutional leaders** with the knowledge and skills needed to implement **responsible research assessment** and **open science practices** across diverse research environments.
+
+At its core, the project promotes the recognition of **diverse research contributions and career paths**, prioritising **qualitative evaluation** with **peer review** as a central practice. It explicitly discourages the inappropriate use of journal- and publication-based metrics, such as the **Journal Impact Factor (JIF)** and **h-index**, in line with international reform efforts.
+
+## What the Toolkit Includes
+
+Developed in collaboration with the **University of Bedfordshire (UK)**, the OER toolkit will provide:
+
+- Interactive training guides  
+- Online learning modules  
+- Real-world case studies  
+- Video-based learning resources  
+
+These materials are designed to build institutional and individual capacity in **open science**, covering key areas such as:
+
+- Open Science principles  
+- Open research cultures  
+- Research data management  
+- Open data practices  
+- FAIR principles  
+- Data stewardship  
+
+The toolkit is intentionally designed for **scalability and adaptability**, enabling uptake across different institutional, disciplinary, and national contexts.
+
+## Alignment and Impact
+
+This initiative directly supports **CoARA’s commitment to reforming research assessment** and aligns with the **UNESCO Recommendation on Open Science**. By fostering responsible, inclusive, and transparent assessment practices, the toolkit contributes to strengthening institutional readiness for **open science mandates** and long-term research culture change.
+
+## Funding Acknowledgement
+
+This project has received funding from the **European Union’s Horizon Europe Research and Innovation Programme** under **Grant Agreement No. 101131826**.
+
