@@ -26,6 +26,8 @@ These materials are designed to build institutional and individual capacity in *
 
 The toolkit is intentionally designed for **scalability and adaptability**, enabling uptake across different institutional, disciplinary, and national contexts.
 
+![Towards Open Science](https://narratives.insidehighered.com/four-pillars-of-open-science/assets/rALfdOrDqh/uugraphic-2-2560x1597.webp)
+
 ## Alignment and Impact
 
 This initiative directly supports **CoARA’s commitment to reforming research assessment** and aligns with the **UNESCO Recommendation on Open Science**. By fostering responsible, inclusive, and transparent assessment practices, the toolkit contributes to strengthening institutional readiness for **open science mandates** and long-term research culture change.
