@@ -1,4 +1,4 @@
-# Open Research Assessment & Open Science OER Toolkit
+# Open Science OER Toolkit & Open Research Assessment 
 
 ## Project Overview
 
