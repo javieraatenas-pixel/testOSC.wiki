@@ -64,6 +64,7 @@ Strengthens transparency, enhances discoverability of qualitative and quantitati
 
 > **Important:** FAIR is *not* synonymous with “open.”  
 > Data can be FAIR and closed, provided access conditions and reuse terms are clearly described.
+![FAIR Principles Foster](https://www.openaire.eu/images/Guides/FAIRdataprinciples_foster.png "FAIR Principles Foster")
 
 
 ## Why FAIR Matters
@@ -85,6 +86,7 @@ FAIR enables data to be understood not only by future human researchers but also
 - Artificial intelligence  
 
 FAIR operates as a coherent ecosystem, where each component reinforces the others.
+![FAIR Data Lifecycle](https://www.prf.jcu.cz/templates/yootheme/cache/8e/lifecycle-8e800442.webp "FAIR Data Lifecycle")
 
 
 # The Four FAIR Principles in Detail
@@ -144,7 +146,9 @@ Licensing may include:
 - Restricted-access agreements  
 - Clinical governance procedures  
 
-*(Add link here to: Introduction to Open Licences Guide)*
+*See [Introduction to Open Licences Guide](https://github.com/javieraatenas-pixel/testOSC/wiki/A-Practical-Guide-for-Understanding-the-FAIR-Principles)*
+
+**Long-Term Availability**  
 
 **Long-Term Availability**  
 Repositories help ensure metadata and access pathways persist beyond the life of the project.
