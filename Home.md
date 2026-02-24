@@ -1,5 +1,9 @@
 # Open Science OER Toolkit & Open Research Assessment 
 
+### Guides Developed by [Dr Javiera Atenas](https://www.uos.ac.uk/people/dr-javiera-atenas/), University of Suffolk and [Dr Carol Thompson](https://www.beds.ac.uk/howtoapply/departments/school-of-education-and-english/staff/carol-thompson/), University of Bedfordshire
+
+![COARA](https://graspos.eu/templates/yootheme/cache/af/coARA-logo-aff8b8ec.webp)
+
 ## Project Overview
 
 This project aims to develop an **Open Educational Resource (OER) toolkit** to support a cultural shift in **research assessment**, aligned with the principles of the **Coalition for Advancing Research Assessment (CoARA)**. The toolkit is designed to equip **early career researchers**, **principal investigators**, and **institutional leaders** with the knowledge and skills needed to implement **responsible research assessment** and **open science practices** across diverse research environments.
