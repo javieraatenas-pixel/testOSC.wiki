@@ -3,6 +3,9 @@
 ### Guides Developed by [Dr Javiera Atenas](https://www.uos.ac.uk/people/dr-javiera-atenas/), University of Suffolk and [Dr Carol Thompson](https://www.beds.ac.uk/howtoapply/departments/school-of-education-and-english/staff/carol-thompson/), University of Bedfordshire
 
 ![COARA](https://graspos.eu/templates/yootheme/cache/af/coARA-logo-aff8b8ec.webp)
+![COAR BOOST](https://www.coara.org/wp-content/uploads/2024/05/BOOST-800-x-500-px.png)
+
+This project has received funding from the European Union’s Horizon Europe Research and Innovation programme under Grant Agreement No. 101131826.
 
 If you would like to contribute to this project and have guides, case studies, or information to share, please contact Javiera Atenas at [j.atenas@uos.ac.uk](mailto:j.atenas@uos.ac.uk).
 
