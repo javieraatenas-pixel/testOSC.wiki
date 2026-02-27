@@ -12,6 +12,8 @@ This project aims to develop an **Open Educational Resource (OER) toolkit** to s
 
 At its core, the project promotes the recognition of **diverse research contributions and career paths**, prioritising **qualitative evaluation** with **peer review** as a central practice. It explicitly discourages the inappropriate use of journal- and publication-based metrics, such as the **Journal Impact Factor (JIF)** and **h-index**, in line with international reform efforts.
 
+These guides are being developed under the principles of [Open Science](https://www.cos.io/open-science) and [Open Education](https://oro.open.ac.uk/91847/1/oep.pdf) by curating, adapting, and translating existing guidance to enrich content and build capacity in Open Science through Open Educational Resources (OER), as promoted in the [UNESCO Recommendation on Open Science (2021) — 19-D](https://unesdoc.unesco.org/ark:/48223/pf0000379949) and the [UNESCO OER Dubai Declaration (2024), Area 1: Capacity Building](https://unesdoc.unesco.org/ark:/48223/pf0000392271.locale=en)
+
 ## What the Toolkit Includes
 
 Developed in collaboration with the **University of Bedfordshire (UK)**, the OER toolkit will provide:
