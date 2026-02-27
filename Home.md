@@ -4,6 +4,8 @@
 
 ![COARA](https://graspos.eu/templates/yootheme/cache/af/coARA-logo-aff8b8ec.webp)
 
+If you would like to contribute to this project and have guides, case studies, or information to share, please contact Javiera Atenas at [j.atenas@uos.ac.uk](mailto:j.atenas@uos.ac.uk).
+
 ## Project Overview
 
 This project aims to develop an **Open Educational Resource (OER) toolkit** to support a cultural shift in **research assessment**, aligned with the principles of the **Coalition for Advancing Research Assessment (CoARA)**. The toolkit is designed to equip **early career researchers**, **principal investigators**, and **institutional leaders** with the knowledge and skills needed to implement **responsible research assessment** and **open science practices** across diverse research environments.
