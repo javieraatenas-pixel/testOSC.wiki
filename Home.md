@@ -54,7 +54,7 @@ This initiative directly supports **CoARA’s commitment to reforming research a
 > - Improve learning outcomes  
 > - Maximize the impact of public funding  
 > - Empower educators and learners to become co-creators of knowledge
-> *UNESCO Recommendation on Open Science, iv-19-D*
+>> *UNESCO Recommendation on Open Science, iv-19-D*
 
 ## Using and Sharing These Resources in LibGuides and Online Learning Environments
 
@@ -99,8 +99,7 @@ Users are encouraged to:
 
 Please ensure appropriate **attribution is provided** when reusing or adapting these resources, and clearly indicate if any changes have been made.
 
-
-## Funding Acknowledgement
+## **Funding Acknowledgement**
 
 This project has received funding from the **European Union’s Horizon Europe Research and Innovation Programme** under **Grant Agreement No. 101131826**.
 
