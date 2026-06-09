@@ -97,7 +97,7 @@ Users are encouraged to:
 - **Translate** resources into other languages  
 - **Contextualise** materials for specific disciplines or audiences  
 
-Please ensure appropriate **attribution is provided** when reusing or adapting these resources, and clearly indicate if any changes have been made.
+Please ensure appropriate **attribution is provided** when reusing or adapting these resources.
 
 ## **Funding Acknowledgement**
 
